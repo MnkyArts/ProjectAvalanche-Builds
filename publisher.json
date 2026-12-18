@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "root_keys": [
+    "RWRZX6ulmitBMwH++AWIGqwwGbpX8lfsGUaU2xYUwUZvJ2reJujYJx5Z",
+    "RWRijyFxO4qpavtUc52HpvbaaBh1R6sI1wpyjcX0DFDAgQI5giuw3Gm8"
+  ],
+  "stolen_root_keys": [],
+  "bases": ["https://github.com/MnkyArts/ProjectAvalanche-Builds/releases/download/build-{build}/"],
+  "source": "https://github.com/MnkyArts/ProjectAvalanche"
+}
