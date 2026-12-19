@@ -1,0 +1,25 @@
+untrusted comment: Project Avalanche, dev channel
+RURmBvMeaanb478V4uov4e/jGSE9P8WptmEqokEyAodHEQ3s9c5xs2ZbcOCZXR5PU4VrHS+B8wEJnT0DG0ZR0ooA8E+mkzBOLQI=
+trusted comment: dev-linux-x64.json, build 6, counter 2
+ZpiyHaZ37wfsns7NfxU7k7Hs4n/pMIiFhIeAfulWHFBuc/y50yyFnSD1gF5835J6QSiEBGbxmMgtfnf8pBqgDg==
+{
+  "bases": [
+    "https://github.com/MnkyArts/ProjectAvalanche-Builds/releases/download/build-{build}/"
+  ],
+  "build": 6,
+  "channel": "dev",
+  "counter": 2,
+  "created": "2026-12-19T04:09:52Z",
+  "epoch": 1,
+  "expires": "2027-01-18T04:09:52Z",
+  "format": 1,
+  "list": {
+    "sha256": "7b5c4ffbc8d7348e0f869a3903a644182a14ab5dab369617d29ef9991712934d",
+    "size": 10985
+  },
+  "platform": "linux-x64",
+  "product": "project-avalanche",
+  "type": "pointer",
+  "version": "0.5.0-dev",
+  "withdrawn": []
+}
