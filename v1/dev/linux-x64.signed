@@ -1,21 +1,21 @@
 untrusted comment: Project Avalanche, dev channel
-RURmBvMeaanb45AVQHp5NUDq9nPqi5XvRE5MjBSV0CHwpF9ZM0YbewOp8MjMqkj6ahLOnGcgANb/cfFk0zPQetw8RwcbLvZWEww=
-trusted comment: dev-linux-x64.json, build 14, counter 9
-z1g5idL2lsmq/uxOWW0peoOoA7r5MyMuqTNd81IuC7jQo6/gbgrv7Nh6CYZIYcttFMB/5xxb8asrFc0qc6PDDw==
+RURmBvMeaanb4xKf21rC+dOcrOEmpsDbsdSq2dlUxhJO/4Lfeilw6QD98bMz0oqHhHsXLiTXheGkIyFnyIqXRpUukXDHiTmtQw8=
+trusted comment: dev-linux-x64.json, build 15, counter 10
+9Pfbm1kkXS3gwGz6r1XIyivqhz7dehQaAE94SI+ee+bsRZVC7zWF6938xgQSodxyeIMclpd1r2Eh+X8NHUgTDw==
 {
   "bases": [
     "https://github.com/MnkyArts/ProjectAvalanche-Builds/releases/download/build-{build}/"
   ],
-  "build": 14,
+  "build": 15,
   "channel": "dev",
-  "counter": 9,
-  "created": "2026-12-27T23:00:25Z",
+  "counter": 10,
+  "created": "2026-12-28T16:16:32Z",
   "epoch": 1,
-  "expires": "2027-01-26T23:00:25Z",
+  "expires": "2027-01-27T16:16:32Z",
   "format": 1,
   "list": {
-    "sha256": "aa9d8223b0c23f4699ce97d12bc69bfe966a09cbc3f89bd9117c6a6da43f557b",
-    "size": 14432
+    "sha256": "3c737cb906417538462e12774c7b5dafa3fcb3af3afe44c0099db10e050f80de",
+    "size": 13900
   },
   "platform": "linux-x64",
   "product": "project-avalanche",
