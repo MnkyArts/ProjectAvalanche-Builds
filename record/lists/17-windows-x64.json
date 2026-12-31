@@ -1,0 +1,467 @@
+{
+  "build": 17,
+  "commit": "b3216734625e90303915d21872b2af3ffb7cecd3",
+  "created": "2026-12-31T00:11:55Z",
+  "data": {
+    "game_data": {
+      "reads_from": 1,
+      "reads_to": 2,
+      "writes": 2
+    },
+    "mods": {
+      "reads_from": 1,
+      "reads_to": 1,
+      "writes": 1
+    },
+    "profiles": {
+      "reads_from": 1,
+      "reads_to": 1,
+      "writes": 1
+    },
+    "settings": {
+      "reads_from": 1,
+      "reads_to": 1,
+      "writes": 1
+    },
+    "update": {
+      "reads_from": 1,
+      "reads_to": 1,
+      "writes": 1
+    }
+  },
+  "files": [
+    {
+      "check": true,
+      "part": "core",
+      "patches": [
+        {
+          "from": "bc396501ae27e785cb286559a3cb76ff14a57fff8cba1ae1a74917e248788d74",
+          "method": "bsdiff",
+          "sha256": "7083daf096d6b926442e65bed02228da1574d7f6c7fa2e210c8d75bd622e144b",
+          "size": 2804009
+        },
+        {
+          "from": "569ee1cc57adbebc0c5e5d6e4b5a311318f5ee282ae797fbdc2ed5158ba177ff",
+          "method": "bsdiff",
+          "sha256": "a4a32d0fa73461b808711cc0b6cbf0ca58cd796b9d827f332a3d7352f9d84452",
+          "size": 2898653
+        }
+      ],
+      "path": "Project Avalanche.exe",
+      "program": true,
+      "sha256": "86a1ef8b0df6f8e9426258642ab98b96d2a02fdb8c0c4751cd71776e9d53db03",
+      "size": 48294912,
+      "whole": {
+        "method": "zst",
+        "sha256": "94979607f6b2474c83ad26404b75cc4dc73d1e7a8c0b30fd674658562562aa2a",
+        "size": 15184425
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/LICENSE.txt",
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "size": 35823,
+      "whole": {
+        "method": "zst",
+        "sha256": "15843dcefa7625af72fc1530fcc877ebd3e57847aa3c8315b2c3c9057bae186d",
+        "size": 11716
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/LICENSING.txt",
+      "sha256": "c188bfb383fe45578373158cde7984bd3330e545f6e181ff9da38edda7fa9ec6",
+      "size": 4936,
+      "whole": {
+        "method": "zst",
+        "sha256": "4ea9a1fbbd4dde0167921faa3d3fbd84407f6eda67ddee96567401fad76d59f1",
+        "size": 2174
+      }
+    },
+    {
+      "part": "core",
+      "patches": [
+        {
+          "from": "56ee9d1e6a1464831aeb7b96a135e84a123372ad5d3b319acb3e77a4779a16be",
+          "method": "bsdiff",
+          "sha256": "b1750f5dc283b9b29ddc1de251026fc2e2c29deee0190856ed33e45f16612ebb",
+          "size": 196
+        },
+        {
+          "from": "3bc7b99c6e7caff12d7837bf17b228e47ccd1f29676f44b94b46e52bc1f4700d",
+          "method": "bsdiff",
+          "sha256": "cb3188f4f7b9c60fe202a9a8a6246b4e7763fc518209d211faf0e60b522989b0",
+          "size": 203
+        }
+      ],
+      "path": "app/README.txt",
+      "sha256": "1b706d9da30275ff229d6556acd3b0ea2a1b427bdf1f758493559453535ca829",
+      "size": 3129,
+      "whole": {
+        "method": "zst",
+        "sha256": "4cc238dc83930136d45c4b2c9339972b08505719d75504b10c32df19925e33d0",
+        "size": 1525
+      }
+    },
+    {
+      "part": "server",
+      "path": "app/THIRD_PARTY_NOTICES-server.txt",
+      "sha256": "72343c7b5a5cf42ac3ff55374bb7f1f0fc1ba944487d427336441f47a6ea627e",
+      "size": 886079,
+      "whole": {
+        "method": "zst",
+        "sha256": "60795f8035a7adb205b744e84d9f47fc3a05a83eccc928ceff4c600bb2785552",
+        "size": 60801
+      }
+    },
+    {
+      "part": "tools",
+      "patches": [
+        {
+          "from": "80368f058e816bd0a331aa74296855ee9c29fd75cfa61267f43bfcbb52a020b4",
+          "method": "bsdiff",
+          "sha256": "15fdb00ae4a382a969029299f0b2f3b8fa463290969b55f0bd09b12e377172d1",
+          "size": 1039
+        },
+        {
+          "from": "89aaef8aae4e7afb2f8300d704afea5223f5085809ffbe0a2c70d96b142af5df",
+          "method": "bsdiff",
+          "sha256": "88457ade1a1e148c9a8dbc24f8790296d666543933b405df445829350c6893db",
+          "size": 2804
+        }
+      ],
+      "path": "app/THIRD_PARTY_NOTICES-tools.txt",
+      "sha256": "f51121276c937279946ce3c7834ab62a92569189ec16b539972b62dc617dff7f",
+      "size": 1096918,
+      "whole": {
+        "method": "zst",
+        "sha256": "e0d7eab5a0f08230e29925a2b8905739eeb2c3df761ba3907fd67ff69901f338",
+        "size": 76814
+      }
+    },
+    {
+      "part": "core",
+      "patches": [
+        {
+          "from": "7d59523872d84acf07c1420bd2390277dc76ea6e074bd55c77a956fea6efd9ce",
+          "method": "bsdiff",
+          "sha256": "2a8c49942903a185664c6ababe91e5fddaa251a163d6ed5b35f86edbe4f50b03",
+          "size": 1013
+        },
+        {
+          "from": "fd6227674e2ccc31e149b790527736c6a477a9f40672dcc13ef9f64ed996d9b7",
+          "method": "bsdiff",
+          "sha256": "f06918461f4e21de701d44715df73a4d1bc3727dc712caec233d901ef26b3643",
+          "size": 1501
+        }
+      ],
+      "path": "app/THIRD_PARTY_NOTICES.txt",
+      "sha256": "fecd2d694d6a610ef47ccf596e348e86f5457093e3b4cba50871df2bac224e85",
+      "size": 1390517,
+      "whole": {
+        "method": "zst",
+        "sha256": "dab8acc211b132439738d8d72fd731ca82c87c6ad378000877b9a6c6cdc69e94",
+        "size": 91298
+      }
+    },
+    {
+      "check": true,
+      "part": "core",
+      "patches": [
+        {
+          "from": "86938d62ba85e0dc9898d7f6fb9650475702937ca8fc449c53ea5d59e05dbfba",
+          "method": "bsdiff",
+          "sha256": "8c07747cff257cbe5e72dcfeca3c796d38b6424e178c776211488968426c5add",
+          "size": 12072974
+        },
+        {
+          "from": "629729c3475488af2d659da74fe89183b235e3d46855c2351373c1247660aeda",
+          "method": "bsdiff",
+          "sha256": "dbe3d11e123e4eced8b9ff1408a9e1f8217a29e974d5441e50f903787877b696",
+          "size": 13299078
+        }
+      ],
+      "path": "app/avalanche-game.exe",
+      "program": true,
+      "sha256": "0265f35e0e384e2c3cdc62c1f2b2af9e512ebdb5fa25e69ddaed14f5c6a1dc2a",
+      "size": 180803584,
+      "whole": {
+        "method": "zst",
+        "sha256": "1625e7489344c2f86b9436dbb5a5fefee8a849ac577bfa216ea52f5893d6dc49",
+        "size": 41452088
+      }
+    },
+    {
+      "check": true,
+      "part": "core",
+      "patches": [
+        {
+          "from": "f9429c7064bfea3fe7c2198922a2815e175cd01c11a438f7afbec493805896c7",
+          "method": "bsdiff",
+          "sha256": "5f2e9caf9a9aeb341d9ee3fde21212eadfb6ae998c9f821e05a55271c8f4a0db",
+          "size": 276
+        },
+        {
+          "from": "ee653171d6eedbc4c121a337eb34e2c9534d47d5bf14bd2257ce4e08d8e8a3da",
+          "method": "bsdiff",
+          "sha256": "4e0f477942df49a05403db7612d0d1fc34218c15cdc5cc67bdf23d994548c16e",
+          "size": 281
+        }
+      ],
+      "path": "app/avalanche-movie.exe",
+      "program": true,
+      "sha256": "b08538afb28c4e469fa6c0d7cdc70777dc0049fb96488608b835c119dedba6b9",
+      "size": 2399232,
+      "whole": {
+        "method": "zst",
+        "sha256": "22ef62aec53f4ae9587145ac2465a5dccedc9e08e114edddba765928d48c566d",
+        "size": 788734
+      }
+    },
+    {
+      "check": true,
+      "part": "server",
+      "patches": [
+        {
+          "from": "78f3d84f3b0d7da2a444f34c5a8c7854a79ad45cfe01f5d397733a7e8fb6946c",
+          "method": "bsdiff",
+          "sha256": "4bc4ef3b92bd4d002334ef28c85fc407455ec72990bd814031a1726f28517f57",
+          "size": 2171613
+        },
+        {
+          "from": "8b53f45bc840cc54d8b331dc73ee35b9fab2b76b1c835d9eb4cf2d11a476ffd3",
+          "method": "bsdiff",
+          "sha256": "643a297d7e75a48691c67c7c70e2fd8021afdf6d9f17197a4dca7269091fbc44",
+          "size": 2963491
+        }
+      ],
+      "path": "app/avalanche-server.exe",
+      "program": true,
+      "sha256": "da6d380fdf942c65503cf6de43a7bd0cd485086e3f6c605a55b17e60cc9a586f",
+      "size": 50953728,
+      "whole": {
+        "method": "zst",
+        "sha256": "58e2548c24193f349397e5d7361c1ac5c319bbb62d41f28d12245478ef717385",
+        "size": 13093998
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/fonts/NotoSans-Regular.ttf",
+      "sha256": "f3961a9cde016d41a4879aecda1474d3a36d6bf54fa0e4643de029cc2248b0e8",
+      "size": 431364,
+      "whole": {
+        "method": "zst",
+        "sha256": "d96671b6f668f75f2f063dfe434609cd943aec2fc7571d707cb8b0a8a5277886",
+        "size": 189538
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/fonts/NotoSansArabic-Regular.ttf",
+      "sha256": "bd86ca02f087d7f3c3788ba458fb6b73744c7639ed276b8d870dba6def6c40d0",
+      "size": 142140,
+      "whole": {
+        "method": "zst",
+        "sha256": "e9988a974fc019f25361f8fa88d2365497f8e33523160d0067d4443542fa0201",
+        "size": 59654
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/fonts/NotoSansCJKjp-Regular.otf",
+      "sha256": "68a3fc98800b2a27b371f2fb79991daf3633bd89309d4ffaa6946fd587f375b5",
+      "size": 16467736,
+      "whole": {
+        "method": "zst",
+        "sha256": "8e9cfaf65b542ff7031644923a3c35173ac172822453ae94d346170463d65f4f",
+        "size": 11941386
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/fonts/NotoSansDevanagari-Regular.ttf",
+      "sha256": "9c7d935139ea6a1e6ad9dbac4f6d27ece1e04bca8123c8888d00a0f9df4724cd",
+      "size": 184228,
+      "whole": {
+        "method": "zst",
+        "sha256": "05abcce4fec4be158369e523999d946fd55fdd3eff1e06a70862506a14b6773a",
+        "size": 66937
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/fonts/NotoSansHebrew-Regular.ttf",
+      "sha256": "04272f5600d0ec816d31d0df73b23aa8d3501ea359ebe820da31c11ffcf00853",
+      "size": 16836,
+      "whole": {
+        "method": "zst",
+        "sha256": "1f4e180201c205df597193940d70101b40518c3964c6e10374c5b303f64bfbef",
+        "size": 8290
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/fonts/NotoSansThai-Regular.ttf",
+      "sha256": "d4303fe9c63ebb72759ca8b6d2040c8ae81689f7d08d7b91c656154382b49313",
+      "size": 20960,
+      "whole": {
+        "method": "zst",
+        "sha256": "ecb5480513f8a73019e8c435c92e6a4bb183146ea8ef8a665606124271e9a08a",
+        "size": 10931
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/fonts/OFL.txt",
+      "sha256": "fd4d498b2068773e12bc23cfcddc2dc2729bb2a8b62111431602b15f9accfbc7",
+      "size": 5124,
+      "whole": {
+        "method": "zst",
+        "sha256": "de3c3e6d94779b9b190af1b4765a15722bede80ca71372ab9fda5f97171b4d25",
+        "size": 2170
+      }
+    },
+    {
+      "part": "core",
+      "path": "app/fonts/fonts.toml",
+      "sha256": "cfa57213c5f572870b86e6e7c19180ccfa76249728bc0d34bc6be2f4256c165d",
+      "size": 5160,
+      "whole": {
+        "method": "zst",
+        "sha256": "3358236808d67ad32ebda0e114b5ac451a94c0ddd9411492cf0e6264c44e5be3",
+        "size": 1452
+      }
+    },
+    {
+      "part": "tools",
+      "patches": [
+        {
+          "from": "db8822e603db8a3f428123621b1018bd021b6a78cff77a050d067eb18ffb5a19",
+          "method": "bsdiff",
+          "sha256": "660433b5050874cbe31e38fd69ef4e1162bbfeb93f58d3814ea221c259c539ea",
+          "size": 1230745
+        },
+        {
+          "from": "8c1c4ee2dc6fe63e799e3163a8197b27cef90f4b97d299f604c850daf3cb5f30",
+          "method": "bsdiff",
+          "sha256": "a0caf6bb22971cac9f025e1bda100b3fe715f3d2919238c9860d68b34ff842db",
+          "size": 1299070
+        }
+      ],
+      "path": "app/ssx-assets.exe",
+      "program": true,
+      "sha256": "dba4a1c6f1cca247c5953ef3200bec9539fbaf61ffe47c9ae0214916ce3877cb",
+      "size": 30042112,
+      "whole": {
+        "method": "zst",
+        "sha256": "fa7fc7af71f219d6b1166dbb7e6518a058ab85d4423e4ee237b1bf442e76f572",
+        "size": 8036125
+      }
+    },
+    {
+      "part": "tools",
+      "patches": [
+        {
+          "from": "95e62685b8792d7b6d6f12297d04fcef30be19b0c648ea07049e240c28cece93",
+          "method": "bsdiff",
+          "sha256": "c660f9794709ad06e9ad1049fe2f5da1780ff689b214882ee7311ff4b23e065b",
+          "size": 852277
+        },
+        {
+          "from": "1cef7c62aea908a4d319b99cb93bd77e75f0da4649f339d52c1f9c02c211b564",
+          "method": "bsdiff",
+          "sha256": "8396fc709db1fa683e9347dc2a431241b11d83e7ea789571905e2bfd461702ed",
+          "size": 898490
+        }
+      ],
+      "path": "app/ssx-map-check.exe",
+      "program": true,
+      "sha256": "0e8072d733de531e5a478231abb829ea633d888d88849562fe7740b3a82b26ea",
+      "size": 16849920,
+      "whole": {
+        "method": "zst",
+        "sha256": "1df1335a06e78390176a1ee01b1489a0da5d6436f9853019068096845fbac9fd",
+        "size": 4804435
+      }
+    },
+    {
+      "part": "tools",
+      "patches": [
+        {
+          "from": "aa07e6cb7898bd02ca138df9414dadb54aeeeda3f0ca5f647f9864a52498f849",
+          "method": "bsdiff",
+          "sha256": "f546a942cf2b4d5b24f0d9d3955b80c9b6ffbbad2243a4065ded28fc99bc79ef",
+          "size": 125245
+        },
+        {
+          "from": "6dd6840a343bfc5b2f1ccf4d726bdbb5da473c5576b340002c7824f395790eb5",
+          "method": "bsdiff",
+          "sha256": "facfd05aa74a3b71498baf257ba147e3f44a15b870f34dc28e33a6960fbec547",
+          "size": 124733
+        }
+      ],
+      "path": "app/ssx-script-check.exe",
+      "program": true,
+      "sha256": "93a790dd7f160eca41c8d45bfde6eddd3a8ddd7c76a82836bcb4583c22065304",
+      "size": 6345216,
+      "whole": {
+        "method": "zst",
+        "sha256": "c056704855f5d7d65892612a7dd2beb69b7f6cf2d977ead929217ed74a8f8ddd",
+        "size": 1892818
+      }
+    },
+    {
+      "part": "tools",
+      "patches": [
+        {
+          "from": "f97c45612ea1dfdf91a871cf73aa8e61e79299f5802c7ae9123d6b9aa8e247db",
+          "method": "bsdiff",
+          "sha256": "2b96235aa14fc273ddc0d89d8cf6444ba899f4834d4fa9d2e2a074340715436a",
+          "size": 4057883
+        },
+        {
+          "from": "50b796e479eff5820068a80eee6308724364ad63b6341feec5caa855ea39e386",
+          "method": "bsdiff",
+          "sha256": "e4b579d346c7529a6ffe5a7c771917ff303ea2e42f7692cb79bdf9458cce9237",
+          "size": 4423100
+        }
+      ],
+      "path": "app/ssx-shader-check.exe",
+      "program": true,
+      "sha256": "c75139fe5c4dcb0f6d46164a60dfa7933cf2a2dde5c4c7f0e038e6b9f8e5217f",
+      "size": 76674560,
+      "whole": {
+        "method": "zst",
+        "sha256": "59b0f42e1250f25851c865428ce1e0667d3a5fdc8c30e92b923c5a866e5ab0ac",
+        "size": 15431959
+      }
+    }
+  ],
+  "format": 1,
+  "line": "dev",
+  "parts": [
+    {
+      "id": "core",
+      "required": true
+    },
+    {
+      "id": "server",
+      "required": false
+    },
+    {
+      "id": "tools",
+      "required": false
+    }
+  ],
+  "platform": "windows-x64",
+  "product": "project-avalanche",
+  "protocol": 16,
+  "roots": [
+    "RWRZX6ulmitBMwH++AWIGqwwGbpX8lfsGUaU2xYUwUZvJ2reJujYJx5Z",
+    "RWRijyFxO4qpavtUc52HpvbaaBh1R6sI1wpyjcX0DFDAgQI5giuw3Gm8"
+  ],
+  "type": "build",
+  "version": "0.5.0-dev"
+}
